@@ -5,4 +5,6 @@ document.getElementById("taskForm").addEventListener("submit", function(e) {
   li.textContent = title;
   document.getElementById("taskList").appendChild(li);
   document.getElementById("taskTitle").value = "";
+  console.log("Feature branch: add-task");
+
 });
